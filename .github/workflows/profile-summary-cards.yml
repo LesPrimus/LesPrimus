@@ -23,4 +23,3 @@ jobs:
           BRANCH_NAME: "main"
           TIME_ZONE: "Europe/Rome"
           THEME: "github_dark"
-          ANIMATION: "rgb-soft"
